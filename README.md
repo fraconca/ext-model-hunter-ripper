@@ -26,7 +26,7 @@ When you open a 3D model on Sketchfab, the extension hooks into the viewer's ren
 
 ## Testing Languages (macOS)
 
-You can simulate any supported locale (`en`, `pt-BR`, `de`, `fr`) in an isolated browser window without affecting your main profile:
+You can simulate any supported locale (`en-US`, `pt-BR`, `de`, `fr`) in an isolated browser window without affecting your main profile:
 
 **Google Chrome:**
 
@@ -40,5 +40,5 @@ open -n -a "Google Chrome" --args --lang=fr --user-data-dir=/tmp/chrome-fr
 open -n -a "Brave Browser" --args --lang=fr --user-data-dir=/tmp/brave-fr
 ```
 
-Replace `fr` with `de`, `pt-BR`, or `en` to test the other languages, then load the extension in `chrome://extensions/` (or `brave://extensions/`) and open the popup.
+Replace `fr` with `de`, `pt-BR`, or `en-US` to test the other languages, then load the extension in `chrome://extensions/` (or `brave://extensions/`) and open the popup.
 
