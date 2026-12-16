@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Model Hunter Ripper</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="brand">
+        <img src="../icons/icon48.png" alt="Model Hunter Ripper" class="brand-icon" />
+        <div>
+          <h1 class="brand-title">Model Hunter Ripper</h1>
+          <p class="brand-sub">Sketchfab 3D &amp; Texture Ripper</p>
+        </div>
+      </div>
+      <span class="version-pill">v1.0.0</span>
+    </header>
+
+    <section class="status-card" id="currentUrlCard">
+      <div class="status-header">
+        <span class="status-label">Página atual</span>
+        <span class="status-badge neutral" id="urlStatusBadge">Verificando...</span>
+      </div>
+      <p class="current-url" id="currentUrlText">—</p>
+      <p class="status-detail" id="urlStatusDetail"></p>
+    </section>
+
+    <section class="history-section">
+      <div class="history-toolbar">
+        <div class="history-title-wrap">
+          <h2 class="history-title">Arquivos baixados</h2>
+          <span class="count-pill" id="totalCount">0</span>
+        </div>
+        <button type="button" class="clear-btn" id="clearHistoryBtn" title="Limpar histórico">
+          Limpar
+        </button>
+      </div>
+
+      <div class="search-wrap">
+        <input
+          type="search"
+          id="searchInput"
+          class="search-input"
+          placeholder="Filtrar por nome ou URL..."
+          autocomplete="off"
+        />
+      </div>
+
+      <ul class="history-list" id="historyList"></ul>
+
+      <div class="empty-state" id="emptyState" hidden>
+        <p class="empty-title">Nenhum arquivo baixado ainda</p>
+        <p class="empty-sub">Abra um modelo no Sketchfab e clique em <strong>Download 3D</strong>.</p>
+      </div>
+    </section>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

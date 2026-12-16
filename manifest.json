@@ -1,0 +1,62 @@
+{
+  "manifest_version": 3,
+  "name": "Model Hunter Ripper - Sketchfab Model & Texture Ripper",
+  "version": "1.0.0",
+  "description": "Baixe arquivos e modelos 3D do Sketchfab e texturas em alta resolução",
+  "permissions": [
+    "storage",
+    "activeTab"
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "Model Hunter Ripper",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.sketchfab.com/*"
+      ],
+      "js": [
+        "scripts/history-bridge.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "*://*.sketchfab.com/*"
+      ],
+      "js": [
+        "lib/jszip.min.js",
+        "lib/jszip-utils.min.js",
+        "lib/FileSaver.min.js",
+        "scripts/model-ripper.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "*://*.sketchfab.com/3d-models/*",
+        "*://*.sketchfab.com/models/*"
+      ],
+      "js": [
+        "scripts/texture-dumper.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": true,
+      "world": "MAIN"
+    }
+  ]
+}
