@@ -1,6 +1,6 @@
-![Model Hunter Ripper Cover](assets/cover.png)
+![SketchFab Model Hunter & Ripper Cover](assets/cover.png)
 
-# Model Hunter Ripper
+# SketchFab Model Ripper
 
 ![Manifest V3](https://img.shields.io/badge/MANIFEST-V3-00D8FF?style=for-the-badge&logo=googlechrome&logoColor=white)
 ![Chrome 116+](https://img.shields.io/badge/CHROME-116%2B-10B981?style=for-the-badge&logo=googlechrome&logoColor=white)
