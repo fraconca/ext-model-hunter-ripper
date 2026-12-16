@@ -2,7 +2,13 @@
 
 # Model Hunter Ripper
 
-**Model Hunter Ripper** is a Chrome Extension (Manifest V3) designed to extract and download 3D models and high-resolution textures directly from Sketchfab's WebGL viewer.
+![Manifest V3](https://img.shields.io/badge/MANIFEST-V3-00D8FF?style=for-the-badge&logo=googlechrome&logoColor=white)
+![Chrome 116+](https://img.shields.io/badge/CHROME-116%2B-10B981?style=for-the-badge&logo=googlechrome&logoColor=white)
+![Privacy 100% Local](https://img.shields.io/badge/PRIVACY-100%25%20LOCAL-6366F1?style=for-the-badge)
+![Formats](https://img.shields.io/badge/FORMATS-OBJ%20%7C%20MTL%20%7C%20ZIP-F59E0B?style=for-the-badge)
+![Languages](https://img.shields.io/badge/LANGUAGES-EN%20%7C%20PT--BR%20%7C%20DE%20%7C%20FR-0EA5E9?style=for-the-badge)
+
+**Model Hunter Ripper** is a **multilingual** Chrome Extension (Manifest V3) designed to extract and download 3D models and high-resolution textures directly from Sketchfab's WebGL viewer, running **100% locally** in your browser.
 
 ## What It Does
 
