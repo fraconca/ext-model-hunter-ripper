@@ -1,6 +1,6 @@
-![SketchFab Model Hunter & Ripper Cover](assets/cover.png)
+![SketchFab 3D Model Ripper Cover](assets/cover.png)
 
-# SketchFab Model Ripper
+# SketchFab 3D Model Ripper / Downloader Extensions
 
 ![Manifest V3](https://img.shields.io/badge/MANIFEST-V3-00D8FF?style=for-the-badge&logo=googlechrome&logoColor=white)
 ![Chrome 116+](https://img.shields.io/badge/CHROME-116%2B-10B981?style=for-the-badge&logo=googlechrome&logoColor=white)
