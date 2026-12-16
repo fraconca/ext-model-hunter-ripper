@@ -60,4 +60,4 @@ This extension is based on the original userscripts created by **Risk**:
 
 Have questions or feedback? Reach out on LinkedIn:
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Contact%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-linkedin-profile)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Contact%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/flavio-conca/)
