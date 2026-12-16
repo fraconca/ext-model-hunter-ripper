@@ -2,6 +2,7 @@
   "use strict";
 
   const STORAGE_KEY = "downloadHistory";
+  const t = (key, subs) => chrome.i18n.getMessage(key, subs) || key;
 
   const currentUrlCard = document.getElementById("currentUrlCard");
   const urlStatusBadge = document.getElementById("urlStatusBadge");
@@ -36,8 +37,8 @@
 
   function updateCurrentUrlStatus(tabUrl, history) {
     if (!tabUrl) {
-      currentUrlText.textContent = "URL indisponível";
-      urlStatusBadge.textContent = "Sem histórico";
+      currentUrlText.textContent = t("urlUnavailable");
+      urlStatusBadge.textContent = t("noHistory");
       urlStatusBadge.className = "status-badge neutral";
       urlStatusDetail.textContent = "";
       return;
@@ -51,14 +52,14 @@
 
     if (matches.length > 0) {
       currentUrlCard.classList.add("has-history");
-      urlStatusBadge.textContent = "Já baixado";
+      urlStatusBadge.textContent = t("alreadyDownloaded");
       urlStatusBadge.className = "status-badge success";
-      urlStatusDetail.textContent = `${matches.length} arquivo(s) baixado(s) desta URL • Último: ${formatDate(matches[0].timestamp)}`;
+      urlStatusDetail.textContent = t("historyDetail", [String(matches.length), formatDate(matches[0].timestamp)]);
     } else {
       currentUrlCard.classList.remove("has-history");
-      urlStatusBadge.textContent = "Sem histórico";
+      urlStatusBadge.textContent = t("noHistory");
       urlStatusBadge.className = "status-badge neutral";
-      urlStatusDetail.textContent = "Nenhum download registrado nesta URL pela extensão.";
+      urlStatusDetail.textContent = t("noHistoryDetail");
     }
   }
 
@@ -88,7 +89,7 @@
 
       const type = document.createElement("span");
       type.className = "item-type";
-      type.textContent = item.fileType === "texture" ? "Textura" : "3D";
+      type.textContent = item.fileType === "texture" ? t("typeTexture") : t("typeModel");
 
       top.appendChild(name);
       top.appendChild(type);
@@ -151,5 +152,26 @@
     });
   });
 
-  document.addEventListener("DOMContentLoaded", loadState);
+  function applyStaticTranslations() {
+    const map = [
+      [".brand-sub", "brandSub"],
+      [".status-label", "currentPage"],
+      ["#urlStatusBadge", "checking"],
+      [".history-title", "downloadedFiles"],
+      ["#clearHistoryBtn", "clear"],
+      [".empty-title", "emptyTitle"],
+      [".empty-sub", "emptySub"]
+    ];
+    map.forEach(([sel, key]) => {
+      const el = document.querySelector(sel);
+      if (el) el.textContent = t(key);
+    });
+    clearHistoryBtn.title = t("clearTitle");
+    searchInput.placeholder = t("searchPlaceholder");
+  }
+
+  document.addEventListener("DOMContentLoaded", () => {
+    applyStaticTranslations();
+    loadState();
+  });
 })();

@@ -1,0 +1,20 @@
+{
+  "extName": { "message": "Model Hunter Ripper - Sketchfab 3D & Texture Ripper" },
+  "extDescription": { "message": "Laden Sie 3D-Modelle und hochauflösende Texturen von Sketchfab herunter." },
+  "brandSub": { "message": "Sketchfab 3D & Texture Ripper" },
+  "currentPage": { "message": "Aktuelle Seite" },
+  "checking": { "message": "Wird geprüft..." },
+  "urlUnavailable": { "message": "URL nicht verfügbar" },
+  "alreadyDownloaded": { "message": "Bereits heruntergeladen" },
+  "noHistory": { "message": "Kein Verlauf" },
+  "historyDetail": { "message": "$COUNT$ Datei(en) von dieser URL heruntergeladen • Zuletzt: $DATE$", "placeholders": { "count": { "content": "$1" }, "date": { "content": "$2" } } },
+  "noHistoryDetail": { "message": "Keine Downloads für diese URL durch die Erweiterung erfasst." },
+  "downloadedFiles": { "message": "Heruntergeladene Dateien" },
+  "clear": { "message": "Leeren" },
+  "clearTitle": { "message": "Verlauf leeren" },
+  "searchPlaceholder": { "message": "Nach Name oder URL filtern..." },
+  "emptyTitle": { "message": "Noch keine Dateien heruntergeladen" },
+  "emptySub": { "message": "Öffnen Sie ein Sketchfab-Modell und klicken Sie auf DOWNLOAD MODEL." },
+  "typeTexture": { "message": "Textur" },
+  "typeModel": { "message": "3D" }
+}
