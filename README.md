@@ -42,3 +42,11 @@ open -n -a "Brave Browser" --args --lang=fr --user-data-dir=/tmp/brave-fr
 
 Replace `fr` with `de`, `pt-BR`, or `en-US` to test the other languages, then load the extension in `chrome://extensions/` (or `brave://extensions/`) and open the popup.
 
+## Credits
+
+This extension is based on the original userscripts created by **Risk**:
+- **Sketchfab Model Ripper V5+** (`v0.9.1`)
+- **Sketchfab Texture Dumper V5+** (`v0.0.3`, MIT License)
+- Original repository: [https://github.com/gamedev44/Fabulous-Ripper](https://github.com/gamedev44/Fabulous-Ripper)
+
+
