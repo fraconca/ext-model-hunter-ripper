@@ -76,12 +76,47 @@
   
     function addViewBtn() {
       let btn = document.createElement("button");
-      btn.innerHTML = "goto download";
-      btn.style.position = "absolute"
-      btn.style.top = "0"
-      btn.style.left = "0"
+      btn.type = "button";
+      btn.id = "mhr-goto-download-btn";
+      btn.setAttribute("title", "Abrir visualizador para download");
+      btn.style.cssText = [
+        "position:fixed",
+        "top:16px",
+        "right:16px",
+        "z-index:2147483647",
+        "display:inline-flex",
+        "align-items:center",
+        "gap:6px",
+        "padding:8px 16px",
+        "border:none",
+        "border-radius:10px",
+        "background:linear-gradient(135deg,#06b6d4 0%,#4f46e5 100%)",
+        "color:#ffffff",
+        "font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif",
+        "font-size:12px",
+        "font-weight:700",
+        "letter-spacing:0.04em",
+        "text-transform:uppercase",
+        "cursor:pointer",
+        "box-shadow:0 4px 16px rgba(0,0,0,0.45),0 2px 10px rgba(79,70,229,0.4)",
+        "transition:transform 0.15s ease,box-shadow 0.15s ease,opacity 0.15s ease"
+      ].join(";");
+      btn.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg><span>Go to Download</span>';
+      btn.addEventListener("mouseenter", () => {
+        btn.style.transform = "translateY(-1px)";
+        btn.style.boxShadow = "0 6px 20px rgba(0,0,0,0.5),0 4px 14px rgba(6,182,212,0.5)";
+      });
+      btn.addEventListener("mouseleave", () => {
+        btn.style.transform = "translateY(0)";
+        btn.style.boxShadow = "0 4px 16px rgba(0,0,0,0.45),0 2px 10px rgba(79,70,229,0.4)";
+      });
+      ["mousedown", "pointerdown"].forEach((evtName) => {
+        btn.addEventListener(evtName, (e) => e.stopPropagation(), false);
+      });
       document.body.appendChild(btn);
-      btn.onclick = () => {
+      btn.onclick = (e) => {
+        e.preventDefault();
+        e.stopPropagation();
         let link = document.createElement("a");
         link.setAttribute("href", `https://sketchfab.com/models/${model_id}/embed?autostart=1&internal=1&tracking=0&ui_ar=0&ui_infos=0&ui_snapshots=1&ui_stop=0&ui_theatre=1&ui_watermark=0`);
         link.setAttribute("target", "_blank");
