@@ -101,7 +101,7 @@
       "box-shadow:0 4px 16px rgba(0,0,0,0.45),0 2px 10px rgba(79,70,229,0.4)",
       "transition:transform 0.15s ease,box-shadow 0.15s ease,opacity 0.15s ease"
     ].join(";");
-    btn.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg><span>Download</span>';
+    btn.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg><span>TRY DOWNLOAD</span>';
     btn.addEventListener("mouseenter", () => {
       btn.style.transform = "translateY(-1px)";
       btn.style.boxShadow = "0 6px 20px rgba(0,0,0,0.5),0 4px 14px rgba(6,182,212,0.5)";

@@ -16,3 +16,8 @@ Extensão Chrome (Manifest V3) para baixar modelos 3D (`.zip`) e texturas em alt
 1. Abra `chrome://extensions/` no Chrome.
 2. Ative o **Modo do desenvolvedor** no canto superior direito.
 3. Clique em **Carregar sem compactação** e selecione a pasta deste repositório.
+
+## Link do Site para Baixar
+
+Sketchfab Texture Dumper V5+
+// @namespace   Violentmonkey Scripts

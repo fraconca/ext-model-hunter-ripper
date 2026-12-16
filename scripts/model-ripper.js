@@ -73,7 +73,7 @@ var addbtnfunc;
             btn.style.background = "linear-gradient(135deg,#06b6d4 0%,#4f46e5 100%)";
             btn.style.opacity = "1";
             btn.style.cursor = "pointer";
-            btn.innerHTML = DOWNLOAD_ICON_SVG + "<span>Download 3D</span>";
+            btn.innerHTML = DOWNLOAD_ICON_SVG + "<span>DOWNLOAD MODEL</span>";
         }
     }
 
@@ -113,7 +113,7 @@ var addbtnfunc;
                 "box-shadow:0 4px 16px rgba(0,0,0,0.45),0 2px 10px rgba(79,70,229,0.4)",
                 "transition:transform 0.15s ease,box-shadow 0.15s ease,opacity 0.15s ease"
             ].join(";");
-            btn.innerHTML = DOWNLOAD_ICON_SVG + '<span>Download 3D</span>';
+            btn.innerHTML = DOWNLOAD_ICON_SVG + '<span>DOWNLOAD MODEL</span>';
             btn.addEventListener("mouseenter", function() {
                 btn.style.transform = "translateY(-1px)";
                 btn.style.boxShadow = "0 6px 20px rgba(0,0,0,0.5),0 4px 14px rgba(6,182,212,0.5)";
